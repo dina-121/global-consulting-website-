@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Consulting - Premium Strategic Advisory</title>
+ <link rel="stylesheet" href="styles.css">
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Global Consulting Firm provides premium strategic advisory services, helping businesses transform complexity into competitive advantage.">
+    <meta name="keywords" content="consulting, strategy, business advisory, digital transformation, global consulting">
+    <meta name="author" content="Global Consulting Firm">
+    
+    <!-- Open Graph tags -->
+    <meta property="og:title" content="Global Consulting - Premium Strategic Advisory">
+    <meta property="og:description" content="Transforming complexity into competitive advantage">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>G</text></svg>">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-icon" style="font-size: 2rem; color: var(--color-gold); font-weight: bold;">G</div>
+                <span class="logo-text ms-2" style="font-weight: 600; color: var(--text-primary);">GLOBAL</span>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="loading-text" style="color: var(--color-gold); font-size: 0.75rem; letter-spacing: 1px;">Loading Excellence...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <div class="logo-icon" style="font-size: 1.5rem; color: var(--color-gold); font-weight: bold;">G</div>
+                <span class="logo-text ms-2" style="font-weight: 600; color: var(--text-primary);">GLOBAL</span>
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-en="About" data-ar="من نحن">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#approach" data-en="Approach" data-ar="منهجيتنا">Approach</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#success" data-en="Success" data-ar="النجاحات">Success</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex align-items-center">
+                    <button id="themeToggle" class="btn btn-icon me-3" style="background: rgba(197, 160, 89, 0.1); border: 1px solid rgba(197, 160, 89, 0.2); color: var(--color-gold); width: 36px; height: 36px; border-radius: 50%;">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button id="langToggle" class="btn btn-language" style="background: rgba(197, 160, 89, 0.1); border: 1px solid rgba(197, 160, 89, 0.2); color: var(--text-primary); padding: 0.375rem 0.75rem; border-radius: var(--border-radius-sm);">
+                        <i class="fas fa-globe me-2"></i>
+                        <span id="langText">العربية</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-business-people-shaking-hands-5055-large.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-video-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 text-center">
+                        <div class="hero-badge slide-in">
+                            <span data-en="World-Class Advisory" data-ar="استشارات عالمية المستوى">World-Class Advisory</span>
+                        </div>
+                        
+                        <h1 class="hero-title mt-3 slide-in" style="animation-delay: 0.1s">
+                            <span data-en="Redefining Excellence in Global Strategy" 
+                                  data-ar="إعادة تعريف التميز في الاستراتيجية العالمية">
+                                Redefining Excellence in Global Strategy
+                            </span>
+                        </h1>
+                        
+                        <p class="hero-subtitle mt-3 slide-in" style="animation-delay: 0.2s">
+                            <span data-en="Partnering with visionary leaders to architect sustainable growth and competitive advantage in today's dynamic global marketplace"
+                                  data-ar="شراكة مع القادة المبتكرين لتصميم نمو مستدام وميزة تنافسية في السوق العالمية الديناميكية اليوم">
+                                Partnering with visionary leaders to architect sustainable growth and competitive advantage in today's dynamic global marketplace
+                            </span>
+                        </p>
+                        
+                        <div class="hero-stats mt-4 slide-in" style="animation-delay: 0.3s">
+                            <div class="stat-item">
+                                <span class="stat-number">25+</span>
+                                <span class="stat-label" data-en="Years Experience" data-ar="سنوات خبرة">Years Experience</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-number">98%</span>
+                                <span class="stat-label" data-en="Client Satisfaction" data-ar="رضا العملاء">Client Satisfaction</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-number">$5B+</span>
+                                <span class="stat-label" data-en="Value Created" data-ar="قيمة مضافة">Value Created</span>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-buttons mt-4 slide-in" style="animation-delay: 0.4s">
+                            <a href="#contact" class="btn btn-glow me-2 mb-2">
+                                <span data-en="Start Your Journey" data-ar="ابدأ رحلتك">Start Your Journey</span>
+                                <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                            <button class="btn btn-outline-gold mb-2" id="watchVideoBtn">
+                                <i class="fas fa-play-circle me-2"></i>
+                                <span data-en="Watch Story" data-ar="شاهد القصة">Watch Story</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator" style="position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); animation: float 2s ease-in-out infinite;">
+            <div style="width: 24px; height: 40px; border: 2px solid var(--color-gold); border-radius: 12px; position: relative;">
+                <div style="width: 4px; height: 8px; background: var(--color-gold); border-radius: 2px; position: absolute; top: 8px; left: 50%; transform: translateX(-50%); animation: pulse 1.5s infinite;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners-section bg-dark-primary py-4">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="section-title" data-en="Trusted by Industry Titans" data-ar="موثوق به من عمالقة الصناعة">
+                    Trusted by Industry Titans
+                </h2>
+                <p class="section-subtitle" 
+                   data-en="Collaborating with Fortune 500 companies and innovative market leaders across continents"
+                   data-ar="التعاون مع شركات فورتشن 500 وقادة السوق المبتكرين عبر القارات">
+                    Collaborating with Fortune 500 companies and innovative market leaders across continents
+                </p>
+            </div>
+            
+            <div class="partners-carousel">
+                <div class="partner-track">
+                    <!-- Partner Logos -->
+                    <div class="partner-logo">
+                        <i class="fab fa-microsoft fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">Microsoft</span>
+                    </div>
+                    <div class="partner-logo">
+                        <i class="fab fa-aws fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">Amazon</span>
+                    </div>
+                    <div class="partner-logo">
+                        <i class="fas fa-chart-bar fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">Deloitte</span>
+                    </div>
+                    <div class="partner-logo">
+                        <i class="fas fa-university fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">Goldman Sachs</span>
+                    </div>
+                    <div class="partner-logo">
+                        <i class="fas fa-database fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">Oracle</span>
+                    </div>
+                    <div class="partner-logo">
+                        <i class="fas fa-cloud fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">SAP</span>
+                    </div>
+                    <!-- Duplicate for infinite scroll -->
+                    <div class="partner-logo">
+                        <i class="fab fa-microsoft fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">Microsoft</span>
+                    </div>
+                    <div class="partner-logo">
+                        <i class="fab fa-aws fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">Amazon</span>
+                    </div>
+                    <div class="partner-logo">
+                        <i class="fas fa-chart-bar fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">Deloitte</span>
+                    </div>
+                    <div class="partner-logo">
+                        <i class="fas fa-university fa-2x" style="color: var(--color-gold);"></i>
+                        <span style="color: var(--text-primary); font-weight: 500;">Goldman Sachs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section bg-dark-secondary py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <div class="about-image-wrapper" style="border-radius: var(--border-radius-lg); overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" 
+                             alt="Global Consulting Team" class="img-fluid" style="transition: transform 0.4s ease;">
+                        <div style="position: absolute; bottom: 20px; left: 20px; background: var(--color-gradient); padding: 0.75rem 1.5rem; border-radius: var(--border-radius-md); color: var(--color-black); font-weight: 600;">
+                            <div style="font-size: 1.5rem;">25</div>
+                            <div style="font-size: 0.75rem;" data-en="Years Excellence" data-ar="عام من التميز">Years Excellence</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="section-label" data-en="About Our Firm" data-ar="عن شركتنا">About Our Firm</div>
+                    <h2 class="section-title" data-en="Pioneering Strategic Excellence Since 1998" data-ar="ريادة التميز الاستراتيجي منذ 1998">
+                        Pioneering Strategic Excellence Since 1998
+                    </h2>
+                    
+                    <p class="mb-3" style="color: var(--text-secondary); line-height: 1.6;"
+                       data-en="Global Consulting Firm stands at the forefront of strategic advisory, blending decades of industry expertise with innovative thinking to solve complex business challenges."
+                       data-ar="تتصدر شركة الاستشارات العالمية مجال الاستشارات الاستراتيجية، حيث تجمع بين عقود من الخبرة الصناعية والتفكير المبتكر لحل تحديات الأعمال المعقدة.">
+                        Global Consulting Firm stands at the forefront of strategic advisory, blending decades of industry expertise with innovative thinking to solve complex business challenges.
+                    </p>
+                    
+                    <div class="mb-3">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fas fa-check-circle me-2" style="color: var(--color-gold);"></i>
+                            <span data-en="Data-Driven Decision Making" data-ar="صنع القرار القائم على البيانات">Data-Driven Decision Making</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fas fa-check-circle me-2" style="color: var(--color-gold);"></i>
+                            <span data-en="Global Market Intelligence" data-ar="استخبارات السوق العالمية">Global Market Intelligence</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fas fa-check-circle me-2" style="color: var(--color-gold);"></i>
+                            <span data-en="Cross-Industry Expertise" data-ar="خبرة عبر الصناعات">Cross-Industry Expertise</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-outline-gold" id="readMoreBtn">
+                        <span data-en="Read More" data-ar="اقرأ المزيد">Read More</span>
+                        <i class="fas fa-chevron-down ms-2"></i>
+                    </button>
+                    
+                    <div id="moreContent" class="mt-3" style="display: none;">
+                        <p style="color: var(--text-secondary); line-height: 1.6;"
+                           data-en="Our commitment to excellence extends beyond traditional consulting. We embed ourselves within your organization to deliver measurable, sustainable results."
+                           data-ar="يتجاوز التزامنا بالتميز الاستشارات التقليدية. ننغمس داخل مؤسستك لتحقيق نتائج قابلة للقياس ومستدامة.">
+                            Our commitment to excellence extends beyond traditional consulting. We embed ourselves within your organization to deliver measurable, sustainable results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section bg-dark-primary py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-label" data-en="Our Services" data-ar="خدماتنا">Our Services</div>
+                <h2 class="section-title" data-en="Comprehensive Strategic Solutions" data-ar="حلول استراتيجية شاملة">Comprehensive Strategic Solutions</h2>
+            </div>
+            
+            <div class="row g-3">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card glass-card will-change">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="mb-2" data-en="Strategic Consulting" data-ar="الاستشارات الاستراتيجية">Strategic Consulting</h3>
+                        <p class="mb-3" style="color: var(--text-secondary); font-size: 0.875rem;"
+                           data-en="Navigate complex business landscapes with data-driven strategic frameworks"
+                           data-ar="التنقل في بيئات الأعمال المعقدة باستخدام أطر استراتيجية قائمة على البيانات">
+                            Navigate complex business landscapes with data-driven strategic frameworks
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span style="padding: 0.25rem 0.5rem; background: rgba(197, 160, 89, 0.1); border-radius: 50px; font-size: 0.75rem; color: var(--color-gold);"
+                                  data-en="Analysis" data-ar="تحليل">Analysis</span>
+                            <span style="padding: 0.25rem 0.5rem; background: rgba(197, 160, 89, 0.1); border-radius: 50px; font-size: 0.75rem; color: var(--color-gold);"
+                                  data-en="Strategy" data-ar="استراتيجية">Strategy</span>
+                            <span style="padding: 0.25rem 0.5rem; background: rgba(197, 160, 89, 0.1); border-radius: 50px; font-size: 0.75rem; color: var(--color-gold);"
+                                  data-en="Growth" data-ar="نمو">Growth</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card glass-card will-change">
+                        <div class="service-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <h3 class="mb-2" data-en="Financial Advisory" data-ar="الاستشارات المالية">Financial Advisory</h3>
+                        <p class="mb-3" style="color: var(--text-secondary); font-size: 0.875rem;"
+                           data-en="Optimize capital structure and enhance financial performance"
+                           data-ar="تحسين هيكل رأس المال وتعزيز الأداء المالي">
+                            Optimize capital structure and enhance financial performance
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span style="padding: 0.25rem 0.5rem; background: rgba(197, 160, 89, 0.1); border-radius: 50px; font-size: 0.75rem; color: var(--color-gold);"
+                                  data-en="Valuation" data-ar="التقييم">Valuation</span>
+                            <span style="padding: 0.25rem 0.5rem; background: rgba(197, 160, 89, 0.1); border-radius: 50px; font-size: 0.75rem; color: var(--color-gold);"
+                                  data-en="Capital" data-ar="رأس المال">Capital</span>
+                            <span style="padding: 0.25rem 0.5rem; background: rgba(197, 160, 89, 0.1); border-radius: 50px; font-size: 0.75rem; color: var(--color-gold);"
+                                  data-en="Risk" data-ar="المخاطر">Risk</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card glass-card will-change">
+                        <div class="service-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="mb-2" data-en="Digital Transformation" data-ar="التحول الرقمي">Digital Transformation</h3>
+                        <p class="mb-3" style="color: var(--text-secondary); font-size: 0.875rem;"
+                           data-en="Accelerate innovation through cutting-edge technology integration"
+                           data-ar="تسريع الابتكار من خلال تكامل التكنولوجيا المتطورة">
+                            Accelerate innovation through cutting-edge technology integration
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span style="padding: 0.25rem 0.5rem; background: rgba(197, 160, 89, 0.1); border-radius: 50px; font-size: 0.75rem; color: var(--color-gold);"
+                                  data-en="AI" data-ar="ذكاء اصطناعي">AI</span>
+                            <span style="padding: 0.25rem 0.5rem; background: rgba(197, 160, 89, 0.1); border-radius: 50px; font-size: 0.75rem; color: var(--color-gold);"
+                                  data-en="Cloud" data-ar="سحابة">Cloud</span>
+                            <span style="padding: 0.25rem 0.5rem; background: rgba(197, 160, 89, 0.1); border-radius: 50px; font-size: 0.75rem; color: var(--color-gold);"
+                                  data-en="Automation" data-ar="أتمتة">Automation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section bg-dark-secondary py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <div class="section-label" data-en="Client Voices" data-ar="أصوات العملاء">Client Voices</div>
+                <h2 class="section-title" data-en="Success Stories That Speak" data-ar="قصص نجاح تتحدث">Success Stories That Speak</h2>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card glass-card" style="width: 320px; flex-shrink: 0;">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--color-gold);">
+                            <div class="ms-3">
+                                <div style="font-weight: 600; color: var(--text-primary);">Michael Rodriguez</div>
+                                <div style="font-size: 0.75rem; color: var(--color-gold);" data-en="CEO, TechVision" data-ar="الرئيس التنفيذي، تيك فيجن">CEO, TechVision</div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6; font-style: italic;"
+                           data-en="Global Consulting transformed our approach to market expansion with incredible results."
+                           data-ar="حولت الاستشارات العالمية نهجنا للتوسع في السوق مع نتائج مذهلة.">
+                            Global Consulting transformed our approach to market expansion with incredible results.
+                        </p>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card glass-card" style="width: 320px; flex-shrink: 0;">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client" style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--color-gold);">
+                            <div class="ms-3">
+                                <div style="font-weight: 600; color: var(--text-primary);">Sarah Chen</div>
+                                <div style="font-size: 0.75rem; color: var(--color-gold);" data-en="CFO, Global Bank" data-ar="الرئيسة المالية، البنك العالمي">CFO, Global Bank</div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6; font-style: italic;"
+                           data-en="Their financial restructuring saved our company $50M annually while improving efficiency."
+                           data-ar="وفرت إعادة الهيكلة المالية 50 مليون دولار سنويًا مع تحسين الكفاءة.">
+                            Their financial restructuring saved our company $50M annually while improving efficiency.
+                        </p>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card glass-card" style="width: 320px; flex-shrink: 0;">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Client" style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--color-gold);">
+                            <div class="ms-3">
+                                <div style="font-weight: 600; color: var(--text-primary);">James Wilson</div>
+                                <div style="font-size: 0.75rem; color: var(--color-gold);" data-en="Board Chairman" data-ar="رئيس مجلس الإدارة">Board Chairman</div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6; font-style: italic;"
+                           data-en="Their digital transformation roadmap completely revolutionized our operations."
+                           data-ar="أحدثت خارطة طريق التحول الرقمي ثورة كاملة في عملياتنا.">
+                            Their digital transformation roadmap completely revolutionized our operations.
+                        </p>
+                    </div>
+                    
+                    <!-- Duplicates for infinite scroll -->
+                    <div class="testimonial-card glass-card" style="width: 320px; flex-shrink: 0;">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--color-gold);">
+                            <div class="ms-3">
+                                <div style="font-weight: 600; color: var(--text-primary);">Michael Rodriguez</div>
+                                <div style="font-size: 0.75rem; color: var(--color-gold);" data-en="CEO, TechVision" data-ar="الرئيس التنفيذي، تيك فيجن">CEO, TechVision</div>
+                            </div>
+                        </div>
+                        <p style="color: var(--text-secondary); font-size: 0.875rem; line-height: 1.6; font-style: italic;"
+                           data-en="Global Consulting transformed our approach to market expansion with incredible results."
+                           data-ar="حولت الاستشارات العالمية نهجنا للتوسع في السوق مع نتائج مذهلة.">
+                            Global Consulting transformed our approach to market expansion with incredible results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section bg-dark-primary py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <div class="section-label" data-en="Get In Touch" data-ar="ابق على تواصل">Get In Touch</div>
+                <h2 class="section-title" data-en="Start Your Transformation" data-ar="ابدأ تحولك">Start Your Transformation</h2>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <form id="contactForm" class="glass-card p-3">
+                        <div class="mb-3">
+                            <label class="form-label" data-en="Full Name" data-ar="الاسم الكامل">Full Name *</label>
+                            <input type="text" class="form-control glass-input" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label" data-en="Email Address" data-ar="البريد الإلكتروني">Email Address *</label>
+                            <input type="email" class="form-control glass-input" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label" data-en="Company" data-ar="الشركة">Company</label>
+                            <input type="text" class="form-control glass-input">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label" data-en="Message" data-ar="الرسالة">Message *</label>
+                            <textarea class="form-control glass-input" rows="4" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-glow w-100">
+                            <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                            <i class="fas fa-paper-plane ms-2"></i>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="glass-card p-3 mb-3">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-envelope me-3" style="color: var(--color-gold); font-size: 1.5rem;"></i>
+                            <div>
+                                <div style="font-weight: 600; color: var(--text-primary);" data-en="Email" data-ar="البريد">Email</div>
+                                <div style="color: var(--text-secondary); font-size: 0.875rem;">contact@globalconsulting.com</div>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fas fa-phone me-3" style="color: var(--color-gold); font-size: 1.5rem;"></i>
+                            <div>
+                                <div style="font-weight: 600; color: var(--text-primary);" data-en="Phone" data-ar="الهاتف">Phone</div>
+                                <div style="color: var(--text-secondary); font-size: 0.875rem;">+1 (555) 123-4567</div>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-map-marker-alt me-3" style="color: var(--color-gold); font-size: 1.5rem;"></i>
+                            <div>
+                                <div style="font-weight: 600; color: var(--text-primary);" data-en="Location" data-ar="الموقع">Location</div>
+                                <div style="color: var(--text-secondary); font-size: 0.875rem;">450 Park Avenue, New York</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="text-center">
+                <div class="d-flex align-items-center justify-content-center mb-3">
+                    <div style="font-size: 1.5rem; color: var(--color-gold); font-weight: bold;">G</div>
+                    <span class="ms-2" style="font-weight: 600; color: var(--text-primary);">GLOBAL CONSULTING</span>
+                </div>
+                <p class="mb-3" style="color: var(--text-secondary); font-size: 0.875rem; max-width: 500px; margin: 0 auto;"
+                   data-en="Transforming business complexity into sustainable competitive advantage"
+                   data-ar="تحويل تعقيد الأعمال إلى ميزة تنافسية مستدامة">
+                    Transforming business complexity into sustainable competitive advantage
+                </p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#" style="color: var(--text-secondary);"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" style="color: var(--text-secondary);"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="color: var(--text-secondary);"><i class="fab fa-facebook"></i></a>
+                </div>
+                <p class="mt-3" style="color: var(--text-secondary); font-size: 0.75rem;"
+                   data-en="© 2024 Global Consulting. All rights reserved."
+                   data-ar="© 2024 الاستشارات العالمية. جميع الحقوق محفوظة.">
+                    © 2024 Global Consulting. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" style="display: none; position: fixed; bottom: 20px; right: 20px; width: 40px; height: 40px; background: var(--color-gradient); border: none; border-radius: 50%; color: var(--color-black); font-size: 1rem; cursor: pointer; z-index: 1000; box-shadow: var(--shadow-md);">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Video Modal -->
+    <div class="modal fade" id="videoModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content glass-card">
+                <div class="modal-body p-0">
+                    <video controls style="width: 100%; border-radius: var(--border-radius-md);">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-business-people-shaking-hands-5055-large.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content glass-card">
+                <div class="modal-body text-center p-4">
+                    <i class="fas fa-check-circle mb-3" style="color: var(--color-success); font-size: 3rem;"></i>
+                    <h5 class="mb-2" data-en="Message Sent!" data-ar="تم الإرسال!">Message Sent!</h5>
+                    <p class="mb-3" style="color: var(--text-secondary); font-size: 0.875rem;"
+                       data-en="Thank you for contacting us. We'll get back to you soon."
+                       data-ar="شكرًا لتواصلك معنا. سنعود إليك قريبًا.">
+                        Thank you for contacting us. We'll get back to you soon.
+                    </p>
+                    <button class="btn btn-glow w-100" data-bs-dismiss="modal">
+                        <span data-en="Continue" data-ar="متابعة">Continue</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+   <script src="script.js"></script>
+</body>
+</html>
